@@ -1,0 +1,21 @@
+SERVER:
+:\Users\eruka>cd C:\Users\eruka\Downloads\cn_lab
+
+C:\Users\eruka\Downloads\cn_lab>python dns_server.py
+DNS Server is running...
+Waiting for client connection...
+Connected to: ('127.0.0.1', 53940)
+Received domain: www.google.com
+Response sent: IP Address(es): 142.251.157.119, 142.251.155.119, 142.251.152.119, 142.251.153.119, 142.251.150.119, 142.251.154.119, 142.251.156.119, 142.251.151.119
+
+
+
+CLIENT::
+
+C:\Users\eruka>cd C:\Users\eruka\Downloads\cn_lab
+
+C:\Users\eruka\Downloads\cn_lab>python dns_client.py
+Enter domain name: www.google.com
+
+DNS Resolution Result:
+IP Address(es): 142.251.157.119, 142.251.155.119, 142.251.152.119, 142.251.153.119, 142.251.150.119, 142.251.154.119, 142.251.156.119, 142.251.151.119
