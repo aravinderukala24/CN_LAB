@@ -1,0 +1,213 @@
+OUTPUT 1:
+PS C:\Users\eruka> Ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::82a1:d0a4:899:1540%7
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::d141:27ca:6499:add6%12
+   IPv4 Address. . . . . . . . . . . : 10.13.8.146
+   Subnet Mask . . . . . . . . . . . : 255.255.224.0
+   Default Gateway . . . . . . . . . : 10.13.0.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::6071:c500:5c98:b6ca%48
+   IPv4 Address. . . . . . . . . . . : 172.30.0.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+OUTPUT2:
+                                         compartments
+PS C:\Users\eruka> Ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Aravind
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-07
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::82a1:d0a4:899:1540%7(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 722075687
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-8F-23-EA-C0-BF-BE-B8-D7-22
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : C2-BF-BE-B8-D7-22
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : C6-BF-BE-B8-D7-22
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 06-18-85-3A-76-9E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::d141:27ca:6499:add6%12(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.13.8.146(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.224.0
+   Lease Obtained. . . . . . . . . . : 02 December 2026 09:10:41
+   Lease Expires . . . . . . . . . . : 02 December 2026 10:19:08
+   Default Gateway . . . . . . . . . : 10.13.0.1
+   DHCP Server . . . . . . . . . . . : 10.13.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 130072510
+   DHCPv6 Client DUID. . . . . . . . : 00-03-00-01-06-18-85-3A-76-9E
+   DNS Servers . . . . . . . . . . . : 10.13.0.1
+                                       1.1.1.1
+                                       8.8.4.4
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : C0-BF-BE-B8-D7-23
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-2A-AE-83
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::6071:c500:5c98:b6ca%48(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.30.0.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 805311837
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-8F-23-EA-C0-BF-BE-B8-D7-22
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+THIRD:
+PS C:\Users\eruka> ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+FOURTH:
+C:\Users\eruka>ping 10.13.0.1
+
+Pinging 10.13.0.1 with 32 bytes of data:
+Reply from 10.13.0.1: bytes=32 time=5ms TTL=64
+Reply from 10.13.0.1: bytes=32 time=5ms TTL=64
+Reply from 10.13.0.1: bytes=32 time=11ms TTL=64
+Reply from 10.13.0.1: bytes=32 time=12ms TTL=64
+
+Ping statistics for 10.13.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 12ms, Average = 8ms
+
+
+FIFTH::
+
+C:\Users\eruka>nslookup google.com
+Server:  UnKnown
+Address:  10.13.0.1
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1025::71
+          2404:6800:4000:1025::64
+          2404:6800:4000:1025::65
+          2404:6800:4000:1025::8a
+          192.178.211.139
+          192.178.211.101
+          192.178.211.102
+          192.178.211.100
+          192.178.211.113
+          192.178.211.138
+
+
+SEVENTHHH::
+C:\Users\eruka>tracert google.com
+
+Tracing route to google.com [192.178.211.102]
+over a maximum of 30 hops:
+
+  1     7 ms     2 ms     2 ms  10.13.0.1
+  2    46 ms    10 ms    19 ms  static-14-192-0-209.pol.net.in [14.192.0.209]
+  3     *        *        9 ms  198.18.54.12
+  4     *        *        *     Request timed out.
+  5    46 ms     5 ms    10 ms  10.127.45.23
+  6    40 ms    27 ms    24 ms  198.18.161.93
+  7    57 ms    79 ms    58 ms  198.19.76.6
+  8    26 ms    23 ms    32 ms  192.178.69.242
+  9    28 ms    27 ms    27 ms  lcbomp-in-f102.1e100.net [192.178.211.102]
+
+Trace complete.
+
+EIGHT:::
+C:\Users\eruka>getmac
+
+Physical Address    Transport Name                                           
+=================== ==========================================================
+06-18-85-3A-76-9E   \Device\Tcpip_{6F50828C-D1D5-4DB8-9DC4-E2E0514647BB}     
+C0-BF-BE-B8-D7-23   Media disconnected                                       
+0A-00-27-00-00-07   \Device\Tcpip_{41371297-8F73-44D6-BA3A-157020B2BBB1}     
+
+C:\Users\eruka>

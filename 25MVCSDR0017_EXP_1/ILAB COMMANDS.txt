@@ -1,0 +1,10 @@
+Quick Revision Table
+No.	Command				Purpose
+1	ipconfig		Displays basic IP configuration
+2	ipconfig /all		Displays complete network details
+3	ping 127.0.0.1		Tests your computer's TCP/IP system
+4	ping 10.13.0.1		Tests router connectivity
+5	ping 8.8.8.8		Tests connectivity to the internet
+6	nslookup google.com	Checks DNS resolution
+7	tracert google.com	Shows the route to a destination
+8	getmac			Displays MAC addresses
